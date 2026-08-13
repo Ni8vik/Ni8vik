@@ -20,7 +20,8 @@ I started with Python and data analysis through **Technosharif** (a Sharif Unive
 
 ## 📫 Reach me
 
-- Add your links here — e.g. LinkedIn, email, personal site
+- LinkedIn: [nima-alimohamadzadeh](https://www.linkedin.com/in/nima-alimohamadzadeh)
+- Email: nimaalimohamadzadeh@gmail.com
 
 ---
 
