@@ -2,7 +2,7 @@
 
 📓 Python developer learning my way into Machine Learning & Deep Learning.
 
-I started with Python and data analysis through **Technosharif** (a Sharif University-affiliated program), and I'm currently working through **numpy, pandas, and scikit-learn** before moving deeper into neural networks and deep learning — also through Technosharif.
+I started with Python and data analysis through **Technosharif** (a Sharif University-affiliated program), and I worked through **numpy, pandas, and scikit-learn** and now I'm moving into neural networks and deep learning — also through Technosharif.
 
 ## 🔭 What I'm working on
 
