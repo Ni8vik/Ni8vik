@@ -6,11 +6,9 @@ I started with Python and data analysis through **Technosharif** (a Sharif Unive
 
 ## 🔭 What I'm working on
 
-- Strengthening my data analysis fundamentals
-
-- Building neural networks from scratch to actually understand what's under the hood (not just following along)
-
 - Slowly building out a portfolio of real projects here
+
+- Learning machine-learning/deep-learning from technosharif
 
 ## 🧰 Some things I've dabbled in
 
