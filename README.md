@@ -1,6 +1,6 @@
 # Hi, I'm Ni8vik 👋
 
-📓 Python developer learning my way into Machine Learning & Deep Learning.
+📓 Python developer focused on machine learning, deep learning, and understanding neural networks from scratch.
 
 I started with Python and data analysis through **Technosharif** (a Sharif University-affiliated program), and I worked through **numpy, pandas, and scikit-learn** and now I'm moving into neural networks and deep learning — also through Technosharif.
 
@@ -10,7 +10,7 @@ I started with Python and data analysis through **Technosharif** (a Sharif Unive
 
 - Learning machine-learning/deep-learning from technosharif
 
-## 🧰 Some things I've dabbled in
+## 🧰 Some things I've worked with in past
 
 - **Manim** — built animations with it a couple of years ago, one of my earlier projects
 
