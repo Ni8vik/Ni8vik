@@ -41,5 +41,5 @@ Python · NumPy · pandas · scikit-learn · PyTorch · TensorFlow/Keras · Matp
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/nima-alimohamadzadeh).
-[email](nimaalimohamadzadeh@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/nima-alimohamadzadeh)
+- [email](nimaalimohamadzadeh@gmail.com)
